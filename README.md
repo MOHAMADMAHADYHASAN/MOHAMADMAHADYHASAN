@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:b8860b&height=180&section=header&text=Mahady%20Hasan&fontSize=42&fontColor=f5d67b&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%2526%20Flutter%20Developer%20%C2%B7%20Build%20%C2%B7%20Test%20%C2%B7%20Secure&descSize=16&descAlignY=58&descColor=ffffff" alt="Mahady Hasan" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,100:b8860b&height=180&section=header&text=Mahady%20Hasan&fontSize=42&fontColor=f5d67b&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20and%20Flutter%20Developer%20%C2%B7%20Build%20%C2%B7%20Test%20%C2%B7%20Secure&descSize=16&descAlignY=58&descColor=ffffff" alt="Mahady Hasan" />
 
 [LinkedIn](https://www.linkedin.com/in/mahady-hasan-/) · Dhaka, Bangladesh
 
