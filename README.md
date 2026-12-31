@@ -10,6 +10,7 @@ I'm a **Junior Software Engineer** from Bangladesh 🇧🇩 building web and mob
 
 ## About me
 
+-  Junior  Software  Engineer  at  [OMEGA  SOLUTION](https://solution.omega.ac)
 - 💼 Building CMS and admin systems — role-based access control, audit logs, SEO tools and form validation
 - 🛡️ I test like an attacker: security checks, wrong-role access and malicious input, not just happy paths
 - ❤️ I love TypeScript, clean architecture and software that survives real users
